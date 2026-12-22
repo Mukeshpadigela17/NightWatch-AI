@@ -1,1 +1,1 @@
-# NightWatch-AI
+Run `python -m nightwatch --hours 6` during the hackathon to create genuine timestamped evidence. Keep the process running; do not fabricate or edit logs.\n

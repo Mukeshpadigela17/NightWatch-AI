@@ -1,0 +1,8 @@
+[
+  {
+    "id": "TASK-001",
+    "title": "Normalize whitespace in slugify",
+    "description": "Collapse repeated whitespace and trim leading/trailing whitespace.",
+    "status": "pending"
+  }
+]
